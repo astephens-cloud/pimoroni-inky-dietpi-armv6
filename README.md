@@ -2,6 +2,11 @@
 
 A troubleshooting runbook documenting the successful setup of a Pimoroni Inky Impression 7.3-inch Spectra 6 display on an original Raspberry Pi Zero W running 32-bit DietPi. The installation initially failed because NumPy and Pillow could not load native shared libraries. After resolving those dependencies, enabling I2C restored automatic display identification. The existing Python virtual environment was preserved throughout.
 
+<img width="850" alt="Pimoroni Inky Display Front" src="https://github.com/user-attachments/assets/bbf67bba-ef06-4424-bc09-03ce3c65529a" />
+
+<img width="850" alt="Pimoroni Inky Display Back" src="https://github.com/user-attachments/assets/847b5fec-5ce0-43ae-a34d-0da8d4b6e600" />
+
+
 ## Environment
 
 | Component | Configuration |
